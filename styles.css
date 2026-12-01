@@ -1,9 +1,12 @@
 :root {
   --ink: #0B1530;          /* navy text, matches the logo */
   --ink-soft: #4A5168;
-  --brand: #F97316;        /* Nsure orange */
-  --brand-hot: #FF5A0A;    /* CTA block orange */
-  --brand-deep: #C2410C;   /* links on white (accessible contrast) */
+  --brand: #F97316;        /* Nsure orange (logo gradient start) */
+  --brand-light: #FDBA74;  /* logo gradient end */
+  --brand-hover: #EA580C;
+  --brand-deep: #C2410C;   /* same orange, darkened so text on white stays readable */
+  --brand-tint: #FFF7ED;
+  --brand-gradient: linear-gradient(135deg, var(--brand) 0%, var(--brand-light) 100%);
   --line: #E6E8EE;
   --bg: #FFFFFF;
   --radius: 18px;
@@ -39,8 +42,8 @@ a { color: inherit; text-decoration: none; }
 }
 .btn:hover { transform: translateY(-1px); }
 .btn:active { transform: translateY(0); }
-.btn--brand { background: var(--brand-hot); color: #fff; }
-.btn--brand:hover { background: #ea4f00; box-shadow: 0 6px 18px -6px rgba(255, 90, 10, .6); }
+.btn--brand { background: var(--brand); color: var(--ink); }
+.btn--brand:hover { background: var(--brand-hover); color: #fff; box-shadow: 0 6px 18px -6px rgba(249, 115, 22, .6); }
 .btn--dark { background: var(--ink); color: #fff; border-radius: 999px; }
 .btn--dark:hover { background: #18244a; }
 .btn--lg { font-size: 1.05rem; padding: 1.05em 1.7em; }
@@ -151,8 +154,8 @@ a { color: inherit; text-decoration: none; }
   letter-spacing: .08em;
   text-transform: uppercase;
   color: var(--brand-deep);
-  background: #FFF1E7;
-  border: 1px solid #FED7BD;
+  background: var(--brand-tint);
+  border: 1px solid var(--brand-light);
   border-radius: 999px;
   padding: 5px 10px;
   margin-bottom: 14px;
@@ -212,7 +215,7 @@ a { color: inherit; text-decoration: none; }
   line-height: 1.6;
   color: var(--ink-soft);
 }
-.hero__cell--cta { background: var(--brand-hot); }
+.hero__cell--cta { background: var(--brand-gradient); }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1080px) {
