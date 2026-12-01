@@ -17,3 +17,16 @@
   links.addEventListener('click', (e) => { if (e.target.closest('a')) setOpen(false); });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setOpen(false); });
 })();
+
+// ---------- Hero video: respect reduced-motion ----------
+(() => {
+  const video = document.querySelector('.hero__video');
+  if (!video) return;
+  const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const apply = () => {
+    if (mq.matches) { video.pause(); video.removeAttribute('autoplay'); }
+    else video.play().catch(() => {});
+  };
+  apply();
+  mq.addEventListener('change', apply);
+})();

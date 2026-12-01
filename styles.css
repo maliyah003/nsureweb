@@ -43,7 +43,7 @@ a { color: inherit; text-decoration: none; }
 .btn:active { transform: translateY(0); }
 .btn--brand { background: var(--brand); color: var(--ink); transition: none; }
 .btn--brand:hover,
-.btn--brand:active { background: var(--brand-hover); transform: none; box-shadow: none; }
+.btn--brand:active { color: #fff; transform: none; box-shadow: none; }
 .btn--dark { background: var(--ink); color: #fff; border-radius: 999px; }
 .btn--dark:hover { background: #18244a; }
 .btn--lg { font-size: 1.05rem; padding: 1.05em 1.7em; }
@@ -137,6 +137,27 @@ a { color: inherit; text-decoration: none; }
   overflow: hidden;
   border-top: 1px solid var(--line);
 }
+.hero__media {
+  position: absolute;
+  inset: 0;
+  background: var(--ink) url("assets/hero-poster.jpg") center / cover no-repeat;
+  overflow: hidden;
+}
+.hero__video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+/* Darken the left/bottom so the white headline stays readable over any frame */
+.hero__media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(11, 21, 48, .72) 0%, rgba(11, 21, 48, .35) 55%, rgba(11, 21, 48, .1) 100%),
+    linear-gradient(0deg, rgba(11, 21, 48, .55) 0%, rgba(11, 21, 48, 0) 45%);
+}
 .hero__inner {
   position: relative;
   flex: 1;
@@ -147,13 +168,14 @@ a { color: inherit; text-decoration: none; }
 }
 
 .hero__title {
+  position: relative;
   margin: 48px 0 0;
   font-family: var(--font-display);
   font-weight: 800;
   font-size: clamp(3.2rem, 8.4vw, 9.5rem);
   line-height: .86;
   letter-spacing: -.055em;
-  color: var(--ink);
+  color: #fff;
 }
 .hero__title span { display: block; }
 
