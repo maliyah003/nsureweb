@@ -121,7 +121,6 @@ a { color: inherit; text-decoration: none; }
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  border-top: 1px solid var(--line);
 }
 .hero__media {
   position: absolute;
