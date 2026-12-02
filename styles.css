@@ -133,6 +133,21 @@ a { color: inherit; text-decoration: none; }
   height: 100%;
   object-fit: cover;
   display: block;
+  pointer-events: none;
+  /* Hidden until it is actually playing, so a blocked autoplay (e.g. iOS Low
+     Power Mode) shows the poster background instead of a play button */
+  opacity: 0;
+  transition: opacity .4s ease;
+}
+.hero__video.is-playing { opacity: 1; }
+/* Never show the browser's own video controls or play overlay */
+.hero__video::-webkit-media-controls,
+.hero__video::-webkit-media-controls-panel,
+.hero__video::-webkit-media-controls-overlay-play-button,
+.hero__video::-webkit-media-controls-start-playback-button {
+  display: none !important;
+  -webkit-appearance: none;
+  opacity: 0 !important;
 }
 /* Darken the left/bottom so the white headline stays readable over any frame */
 .hero__media::after {

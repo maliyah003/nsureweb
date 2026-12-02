@@ -18,14 +18,27 @@
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setOpen(false); });
 })();
 
-// ---------- Hero video: respect reduced-motion ----------
+// ---------- Hero video: autoplay silently, never show a play button ----------
 (() => {
   const video = document.querySelector('.hero__video');
   if (!video) return;
+  video.muted = true;            // must be muted for mobile autoplay
+  video.playsInline = true;
+  video.controls = false;
+
+  // Only reveal the video once frames are actually playing; until then the
+  // poster image behind it shows. If autoplay is blocked it simply stays hidden.
+  video.addEventListener('playing', () => video.classList.add('is-playing'));
+
   const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
   const apply = () => {
-    if (mq.matches) { video.pause(); video.removeAttribute('autoplay'); }
-    else video.play().catch(() => {});
+    if (mq.matches) {
+      video.pause();
+      video.classList.remove('is-playing');
+    } else {
+      const p = video.play();
+      if (p && p.catch) p.catch(() => video.classList.remove('is-playing'));
+    }
   };
   apply();
   mq.addEventListener('change', apply);
