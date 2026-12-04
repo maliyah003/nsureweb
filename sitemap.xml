@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://nsure.tech/</loc>
-    <lastmod>2026-12-04</lastmod>
-  </url>
+  <url><loc>https://nsure.tech/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://nsure.tech/gps-vehicle-tracking-sri-lanka/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://nsure.tech/fleet-tracking/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://nsure.tech/trip-history-reports/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://nsure.tech/geofencing/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://nsure.tech/vehicle-tracking-alerts/</loc><lastmod>2026-12-04</lastmod></url>
 </urlset>
