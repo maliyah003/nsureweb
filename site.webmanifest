@@ -1,7 +1,7 @@
 {
   "name": "Nsure Telemetry",
   "short_name": "Nsure",
-  "description": "Vehicle GPS tracking and fleet telematics.",
+  "description": "Nsure Telemetry: live GPS fleet tracking.",
   "start_url": "/",
   "display": "browser",
   "background_color": "#FFFFFF",
