@@ -218,10 +218,10 @@
         <li><a href="#solutions">How it works</a></li>
         <li><a href="#faq">FAQ</a></li>
         <li><a href="https://app.nsure.tech/">Sign in</a></li>
-        <li class="nav__mobile-cta"><a href="#demo" class="btn btn--brand">Book a Demo</a></li>
+        <li class="nav__mobile-cta"><a href="#demo" class="btn btn--brand">Book a demo</a></li>
       </ul>
 
-      <a href="#demo" class="btn btn--brand nav__cta">Book a Demo</a>
+      <a href="#demo" class="btn btn--brand nav__cta">Book a demo</a>
 
       <button class="nav__toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
         <span></span><span></span>
@@ -255,7 +255,7 @@
         </div>
         <div class="hero__cell hero__cell--cta">
           <a href="#live" class="btn btn--dark btn--lg">Try the live demo <span aria-hidden="true">↓</span></a>
-          <a href="#demo" class="hero__second">Book a Demo</a>
+          <a href="#demo" class="btn btn--light btn--lg">Book a demo</a>
         </div>
       </div>
     </section>
@@ -265,30 +265,24 @@
       <div class="section__head">
         <p class="eyebrow">Live demo</p>
         <h2 class="section__title" id="live-title">Go on, follow a lorry to Kandy</h2>
-        <p class="section__lead">Tap a vehicle to follow it. Green is moving, orange is idling with the engine on, blue is parked. This is how your own fleet looks in Nsure Telemetry.</p>
+        <p class="section__lead">This is the Nsure Telemetry screen you get for your own fleet. Tap a vehicle to follow it, zoom in, or open Alerts.</p>
       </div>
 
       <div class="live">
-        <div class="live__panel">
-          <ul class="live__counts" aria-label="Demo fleet status">
-            <li class="is-moving"><b data-count="moving">6</b> Moving</li>
-            <li class="is-idling"><b data-count="idling">1</b> Idling</li>
-            <li class="is-stationary"><b data-count="stationary">0</b> Stationary</li>
-          </ul>
-          <div class="live__list" role="group" aria-label="Demo vehicles"></div>
+        <div class="live__top">
+          <img src="assets/nsure-logo-dark.svg" alt="Nsure" width="94" height="21" /><span class="live__word">TELEMETRY</span><i></i><b class="live__title">Dashboard</b>
+          <span class="live__clock"><b>&nbsp;</b><small></small></span>
+          <span class="live__co" aria-hidden="true">DF</span><span class="live__user"><b>Demo Fleet</b><small>Demo User</small></span>
         </div>
         <div class="live__map">
-          <div class="live__world"><img src="assets/app/map-1200.webp" srcset="assets/app/map-1200.webp 1200w, assets/app/map-2400.webp 2400w" sizes="(max-width: 900px) 1300px, 1600px" width="1600" height="760" alt="Map of the Colombo to Kandy road, from Warakapola to Kandy" loading="lazy" decoding="async" /></div>
+          <div class="live__world"><img src="assets/app/map-1200.webp" srcset="assets/app/map-1200.webp 1200w, assets/app/map-2400.webp 2400w" sizes="(max-width: 900px) 1300px, 1600px" width="1600" height="760" alt="Map of the Colombo to Kandy road, from Warakapola to Kandy" loading="lazy" decoding="async" draggable="false" /></div>
           <div class="live__pins"></div>
+          <label class="live__search" data-ui="search"><input type="search" placeholder="Search vehicle" aria-label="Search demo vehicles" autocomplete="off" /></label>
+          <div class="live__chips" role="group" aria-label="Demo vehicles"></div>
           <div class="live__toasts" aria-hidden="true"></div>
-          <div class="live__pick">
-            <div><b></b><button type="button" class="live__all">Show all</button></div>
-            <dl>
-              <div><dt>Speed</dt><dd><span data-v="speed">0</span> km/h</dd></div>
-              <div><dt>Ignition</dt><dd data-v="ignition">On</dd></div>
-              <div><dt>Near</dt><dd data-v="place"></dd></div>
-            </dl>
-          </div>
+          <div class="live__btns"><button type="button" data-do="all" data-ui="locate" aria-label="Show whole fleet"></button><button type="button" data-do="in" data-ui="plus" aria-label="Zoom in"></button><button type="button" data-do="out" data-ui="minus" aria-label="Zoom out"></button></div>
+          <section class="live__panel" aria-label="Demo dashboard"></section>
+          <div class="live__dock" role="group" aria-label="Demo menu"><button type="button" data-view="dash" data-ui="dash" aria-label="Dashboard" aria-pressed="true"></button><button type="button" data-view="vehicles" data-ui="truck" aria-label="Vehicles" aria-pressed="false"></button><button type="button" data-view="alerts" data-ui="bell" aria-label="Alerts" aria-pressed="false"><span class="live__badge" hidden></span></button></div>
           <p class="credit"><a href="https://openfreemap.org/">OpenFreeMap</a> © <a href="https://www.openmaptiles.org/">OpenMapTiles</a> Data from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a></p>
         </div>
       </div>
@@ -492,7 +486,7 @@
         <a href="#solutions">How it works</a>
         <a href="#industries">Industries</a>
         <a href="#faq">FAQ</a>
-        <a href="#demo">Book a Demo</a>
+        <a href="#demo">Book a demo</a>
         <a href="https://app.nsure.tech/">Sign in</a>
       </nav>
     </div>

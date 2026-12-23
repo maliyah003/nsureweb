@@ -50,7 +50,7 @@
   if (el) el.textContent = new Date().getFullYear();
 })();
 
-// ---------- Phones: call bar, hidden over the hero and next to the big call button ----------
+// ---------- Phones: call bar, hidden over the hero, the live demo and next to the big call button ----------
 (() => {
   const bar = document.querySelector('.callbar');
   if (!bar) return;
@@ -59,5 +59,5 @@
     for (const e of entries) { if (e.isIntersecting) seen.add(e.target); else seen.delete(e.target); }
     bar.classList.toggle('is-on', seen.size === 0);
   });
-  document.querySelectorAll('.hero, .page-hero, .cta').forEach((el) => io.observe(el));
+  document.querySelectorAll('.hero, .page-hero, .live, .cta').forEach((el) => io.observe(el));
 })();
