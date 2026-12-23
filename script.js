@@ -49,3 +49,15 @@
   const el = document.getElementById('year');
   if (el) el.textContent = new Date().getFullYear();
 })();
+
+// ---------- Phones: call bar, hidden over the hero and next to the big call button ----------
+(() => {
+  const bar = document.querySelector('.callbar');
+  if (!bar) return;
+  const seen = new Set();
+  const io = new IntersectionObserver((entries) => {
+    for (const e of entries) { if (e.isIntersecting) seen.add(e.target); else seen.delete(e.target); }
+    bar.classList.toggle('is-on', seen.size === 0);
+  });
+  document.querySelectorAll('.hero, .page-hero, .cta').forEach((el) => io.observe(el));
+})();

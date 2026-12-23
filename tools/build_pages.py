@@ -19,7 +19,7 @@ def block(start, end):
 
 def relink(s):
     s = s.replace('href="#top"', 'href="../"')
-    s = re.sub(r'href="#(telemetry|solutions|industries|faq)"', r'href="../#\1"', s)
+    s = re.sub(r'href="#(live|telemetry|solutions|industries|faq)"', r'href="../#\1"', s)
     s = s.replace('src="assets/', 'src="../assets/')
     s = re.sub(r'href="([a-z0-9-]+/)"', r'href="../\1"', s)
     return s
@@ -34,29 +34,29 @@ PAGES = [
         "slug": "gps-vehicle-tracking-sri-lanka",
         "crumb": "GPS vehicle tracking in Sri Lanka",
         "title": "GPS Vehicle Tracking in Sri Lanka | Nsure Telemetry",
-        "desc": "Live GPS vehicle and fleet tracking for businesses in Sri Lanka. Track vehicles on a live map, replay trips and get alerts by push, email or SMS. Call 078 991 6619.",
+        "desc": "Live GPS vehicle and fleet tracking for businesses in Sri Lanka. Track vehicles on a live map, replay trips and get alerts on your phone. Call 078 991 6619.",
         "eyebrow": "Nsure Telemetry · Sri Lanka",
         "h1": "GPS vehicle tracking in Sri Lanka",
         "lead": "Nsure Telemetry is live GPS fleet tracking built for Sri Lankan businesses. See every vehicle on a live map, replay any trip, and get an alert on your phone the moment something needs you.",
         "intro_h2": "Built for fleets on Sri Lankan roads",
         "intro": [
             "Nsure Telemetry is the first product from Nsure. A GPS tracker in each vehicle sends its position over the local mobile network, and you follow your whole fleet live from your phone or computer.",
-            "It is set up for how fleets work here: SMS alerts to Sri Lankan mobile numbers, Sri Lanka time on every report, speeds and limits in km/h, and trackers that connect over local 2G and 4G networks such as Mobitel.",
+            "It is set up for how fleets work here: an app in English and Sinhala, Sri Lanka time on every report, speeds and limits in km/h, and trackers that connect over local networks such as Dialog and Mobitel.",
             "Whether you run a few delivery vans in Colombo or buses and lorries across the island, you can see where every vehicle is, where it has been, and what needs your attention.",
         ],
         "list_h2": "Everything you need to track your vehicles",
         "list": [
             ("Live fleet map", "Every vehicle on one map with its status: moving, idling, stopped, offline or in alarm."),
-            ("Trip history and route replay", "Replay any route and get trip, stop and summary reports, exported to Excel or CSV."),
+            ("Trip history and route replay", "Replay any trip and get trip, stop, event and zone-visit reports in Excel or CSV."),
             ("Geozones and speed limits", "Draw zones and road corridors with their own speed limits and get entry and exit events."),
-            ("Alerts by push, email or SMS", "Get notified about overspeeding, zones, ignition or alarms, by the channel you choose."),
-            ("Drivers and maintenance", "Link drivers with RFID or iButton cards and get service reminders by distance, engine hours or date."),
+            ("Alerts on your phone", "Get a push alert for speeding, zones, ignition, services due or tracker alarms."),
+            ("Drivers and maintenance", "Link drivers with RFID or iButton cards and get service reminders by distance or engine hours."),
             ("Team access and share links", "Give each person the right access and share a vehicle's live location with a customer."),
         ],
         "faq": [
             ("Does Nsure GPS tracking work across Sri Lanka?", "Trackers send their position over the mobile network, so they work wherever the vehicle has 2G or 4G coverage. If a tracker briefly loses signal, it keeps its positions and sends them when it reconnects."),
-            ("Can I get vehicle alerts by SMS in Sri Lanka?", "Yes. Alerts can be sent by SMS to Sri Lankan mobile numbers, as well as by push notification and email."),
-            ("Which GPS trackers can I use?", "Nsure Telemetry works with GT06-family GPS trackers, including the WeTrack Lite, on 2G and 4G networks."),
+            ("Is Nsure Telemetry available in Sinhala?", "Yes. Each person can choose English or Sinhala, and their menus, reports and alerts follow that choice."),
+            ("Which GPS trackers can I use?", "GT06-family trackers, such as the Concox WeTrack Lite, and H02 trackers. If you already have trackers, tell us the model and we will check it for you."),
             ("How do I start tracking my vehicles?", "Call Nsure on 078 991 6619 to book a demo. We will show you the platform and help you set up trackers for your vehicles."),
         ],
     },
@@ -81,11 +81,11 @@ PAGES = [
             ("Search and follow", "Find any vehicle in seconds and keep the map centred on it while it moves."),
             ("Vehicle groups and team roles", "Organise vehicles into groups and limit managers and viewers to the groups they look after."),
             ("Live location share links", "Send a customer or colleague a link to follow a vehicle live, without an account."),
-            ("Tracker commands", "Send commands to a tracker from Settings and see its reply, without sending an SMS."),
+            ("Vehicles that look like vehicles", "Lorries, tippers, buses, vans, cars, bikes and three-wheelers each have their own icon, and it turns with the road."),
         ],
         "faq": [
             ("How often does the map update?", "Positions are shown within seconds of the tracker sending them, so the live map stays up to date as vehicles move."),
-            ("Can I share a vehicle's live location?", "Yes. You can create a share link that lets someone follow a vehicle live, and remove it when it is no longer needed."),
+            ("Can I share a vehicle's live location?", "Yes. You can create a share link that lets someone follow a vehicle live, for as long as you choose, from an hour to a week. You can stop it at any time."),
             ("Can I control what each person sees?", "Yes. Each company has owners, admins, managers and viewers, and managers and viewers can be limited to specific vehicle groups."),
         ],
     },
@@ -93,28 +93,28 @@ PAGES = [
         "slug": "trip-history-reports",
         "crumb": "Trip history and reports",
         "title": "Vehicle Trip History, Route Replay & Reports | Nsure",
-        "desc": "Replay any vehicle route on the map and run trip, stop, summary, event and zone reports with Nsure Telemetry. Export to Excel, CSV, GPX or KML.",
+        "desc": "Replay any vehicle trip on the map and run trip, stop, event and zone-visit reports with Nsure Telemetry. Six months of history, with Excel and CSV downloads.",
         "eyebrow": "Trip history and reports",
         "h1": "Trip history, route replay and reports",
         "lead": "See exactly where a vehicle went, where it stopped and for how long, then turn your fleet's data into reports you can export and share.",
         "intro_h2": "Every trip, recorded and ready to replay",
         "intro": [
-            "Nsure Telemetry keeps the full history of every vehicle. Pick a vehicle and a time range to replay its route on the map, or run a report to see trips, stops and totals at a glance.",
+            "Nsure Telemetry keeps six months of history for every vehicle. Pick a vehicle and a period, open a trip and watch it drive the route again on the map.",
             "Every position is checked before it is saved. Readings with no GPS fix, impossible speeds or bad dates are filtered out, duplicates are ignored, and odometer, engine hours and overspeed are worked out for you.",
-            "Export reports to Excel or CSV for your records, and routes to GPX or KML to open in other mapping tools.",
+            "GPS points often land beside the road. Nsure matches the path to the road the vehicle drove, so a replay is easy to read. Download any report to Excel or CSV for your records.",
         ],
         "list_h2": "Reports included",
         "list": [
             ("Route replay", "Play back any route on the map and see where the vehicle was at each moment."),
             ("Trips", "Every journey with start and end, distance, duration and speed."),
             ("Stops", "Where each vehicle stopped and for how long."),
-            ("Daily and period summaries", "Distance, average and top speed and engine hours, per day or for any period."),
+            ("Trips your way", "End a trip when the vehicle stops, when the engine goes off, or when it gets from one zone to another."),
             ("Events", "Alarms, ignition, overspeeding, zone and online or offline events in one list."),
             ("Zone visits", "When each vehicle entered and left your geozones, and how long it stayed."),
         ],
         "faq": [
-            ("Can I replay a vehicle's route?", "Yes. Choose a vehicle and a time range to replay its route on the map, including where it stopped."),
-            ("Which formats can I export?", "Reports export to Excel and CSV, and routes export to GPX and KML."),
+            ("Can I replay a vehicle's route?", "Yes. Choose a vehicle and a period, open a trip and press play. You see its speed and the time at each point."),
+            ("Which formats can I export?", "Excel and CSV, for every report."),
             ("Is bad GPS data shown in reports?", "No. Positions with no GPS fix, impossible speeds or bad dates are filtered out before they become part of a route, and duplicates are never stored twice."),
         ],
     },
@@ -129,59 +129,76 @@ PAGES = [
         "intro_h2": "Zones that match how your vehicles really move",
         "intro": [
             "Geozones in Nsure Telemetry can be circles around a depot or customer, polygons around a site or area, or road corridors that follow a route. Each zone can have its own speed limit.",
-            "When a vehicle enters, leaves or crosses a zone, Nsure records an event. Turn those events into alerts by push notification, email or SMS, and see every visit in the zone-visits report.",
+            "When a vehicle enters, leaves or crosses a zone, Nsure records an event. It can alert your phone, and every visit is in the zone-visits report.",
         ],
         "list_h2": "Geofencing features",
         "list": [
             ("Circles, polygons and road corridors", "Draw zones that fit depots, sites, areas and the roads between them."),
             ("Speed limits per zone", "Set a different limit for a school zone, a yard or a highway corridor."),
             ("Enter, exit and crossing events", "Every time a vehicle enters, leaves or crosses a zone, it is recorded."),
-            ("Zone alerts", "Choose which zones and vehicles alert you, and whether by push, email or SMS."),
+            ("Zone alerts", "Get a push alert when a vehicle enters or leaves. Pick which vehicles each zone applies to."),
             ("Zone-visit reports", "See when each vehicle arrived, left and how long it stayed."),
         ],
         "faq": [
             ("What is vehicle geofencing?", "Geofencing means drawing virtual boundaries on the map. When a tracked vehicle enters or leaves one, you get an event or alert."),
             ("Can a zone have its own speed limit?", "Yes. Each geozone, including road corridors, can have its own speed limit, so overspeeding is judged by where the vehicle is."),
-            ("Can I get an alert when a vehicle leaves a zone?", "Yes. Set an alert rule for the zone and choose push notification, email or SMS."),
+            ("Can I get an alert when a vehicle leaves a zone?", "Yes. Switch on zone alerts in Settings and you get a push notification when a vehicle leaves."),
         ],
     },
     {
         "slug": "vehicle-tracking-alerts",
-        "crumb": "Push, email and SMS alerts",
-        "title": "Vehicle Tracking Alerts by Push, Email & SMS | Nsure",
-        "desc": "Get vehicle alerts for overspeeding, geozones, ignition and tracker alarms by push notification, email or SMS, with cooldowns, business hours and a delivery log.",
+        "crumb": "Vehicle alerts",
+        "title": "Vehicle Tracking Alerts on Your Phone | Nsure Telemetry",
+        "desc": "Get a push alert for speeding, geozones, ignition, services due and tracker alarms with Nsure Telemetry, on Android, iPhone and computers.",
         "eyebrow": "Alerts",
-        "h1": "Vehicle alerts by push, email and SMS",
-        "lead": "Get an alert on your phone the moment something needs you, for the vehicles, zones and events you care about, and nothing you don't.",
-        "intro_h2": "The right alert, to the right person, at the right time",
+        "h1": "Vehicle alerts on your phone",
+        "lead": "Speeding, leaving a zone, a power cut at the tracker: know the moment it happens, and switch off the alerts you don't need.",
+        "intro_h2": "Know first, not last",
         "intro": [
-            "In Nsure Telemetry you set alert rules by event type, tracker alarm, geozone, vehicle or vehicle group. Each rule sends its alerts by push notification, email or SMS.",
-            "Cooldowns stop the same alert repeating over and over, and a business-hours option keeps alerts to working hours when that is all you need. A delivery log shows every alert that was sent and where it went.",
-            "Push notifications work on phones and in browsers. On iPhone, add Nsure to your Home Screen to receive them.",
+            "Nsure Telemetry watches every vehicle and sends a push alert when something needs you. Tap the alert and the vehicle opens on the map.",
+            "Settings has one switch for each type of alert. Repeats are held back, so one long stretch of speeding doesn't fill your phone.",
+            "Alerts reach everyone in your company who can see that vehicle, each in their own language. On iPhone, add Nsure to your Home Screen to receive them.",
         ],
         "list_h2": "What you can be alerted about",
         "list": [
-            ("Overspeeding", "Speed limits for the fleet or for each geozone and road corridor."),
-            ("Geozone entry and exit", "When a vehicle arrives at, leaves or crosses a zone."),
+            ("Speeding", "Against your company's limit, or the limit of the zone or route the vehicle is on."),
+            ("Zone entry and exit", "When a vehicle arrives at or leaves a yard, site or customer."),
             ("Ignition on and off", "Know when vehicles start and stop."),
             ("Tracker alarms", "Alarms raised by the tracker, such as power cut or SOS, where the tracker supports them."),
-            ("Online and offline", "When a tracker stops reporting or comes back online."),
+            ("Services due", "When a vehicle reaches the distance or engine hours you set."),
+            ("Tracker offline", "When a tracker stops reporting, and when it comes back."),
         ],
         "faq": [
-            ("How are alerts delivered?", "By push notification to phones and browsers, by email, or by SMS. Each alert rule chooses its channels."),
-            ("Can I stop repeated alerts?", "Yes. Each rule can have a cooldown, and alerts can be limited to business hours."),
+            ("How are alerts delivered?", "As push notifications to phones and computers. They are also listed in the app, so you can look back at what happened."),
+            ("Can I choose which alerts I get?", "Yes. Your company switches each type of alert on or off in Settings."),
             ("Do push alerts work on iPhone?", "Yes. Add Nsure to your Home Screen on iPhone, then turn on alerts in Settings."),
         ],
     },
 ]
 
 ALL = {p["slug"]: p for p in PAGES}
+# App screenshot on each page: (file in assets/app, is it a phone screen, alt text)
+SHOTS = {
+    "gps-vehicle-tracking-sri-lanka": ("dashboard", False, "Nsure Telemetry dashboard: a live map of demo vehicles between Kegalle and Kandy"),
+    "fleet-tracking": ("dashboard", False, "Nsure Telemetry dashboard: a live map with seven demo vehicles and their status"),
+    "trip-history-reports": ("replay", False, "Trip replay in Nsure Telemetry: a demo lorry driving its recorded route to Kandy"),
+    "geofencing": ("replay", False, "Zones shown as circles on the Nsure Telemetry map, with a demo trip passing through them"),
+    "vehicle-tracking-alerts": ("phone-alerts", True, "Alerts in Nsure Telemetry on a phone: speeding, zone entry and exit, power cut and service due"),
+}
+
+
+def shot(slug):
+    name, phone, alt = SHOTS[slug]
+    if phone:
+        return f'''<div class="show__pic--phone"><div class="phone"><img src="../assets/app/{name}-640.webp" width="640" height="1385" alt="{esc(alt)}" loading="lazy" decoding="async" /></div></div>'''
+    return (f'''<div class="window"><div class="window__bar" aria-hidden="true"><i></i><i></i><i></i><span>app.nsure.tech</span></div>'''
+            f'''<img src="../assets/app/{name}-1100.webp" srcset="../assets/app/{name}-1100.webp 1100w, ../assets/app/{name}-2000.webp 2000w" sizes="90vw" width="2000" height="1250" alt="{esc(alt)}" loading="lazy" decoding="async" /></div>''')
 RELATED_SUMMARY = {
     "gps-vehicle-tracking-sri-lanka": "Live GPS tracking for Sri Lankan fleets.",
     "fleet-tracking": "Every vehicle on one live map.",
     "trip-history-reports": "Route replay, trips, stops and exports.",
     "geofencing": "Zones, road corridors and speed limits.",
-    "vehicle-tracking-alerts": "Alerts by push, email or SMS.",
+    "vehicle-tracking-alerts": "Speeding, zones and alarms on your phone.",
 }
 
 
@@ -272,7 +289,7 @@ def page(p):
       <p class="page-hero__lead">{esc(p['lead'])}</p>
       <div class="page-hero__actions">
         <a href="{PHONE_TEL}" class="btn btn--brand btn--lg">Call {PHONE}</a>
-        <a href="../#telemetry" class="btn btn--ghost btn--lg">See all features</a>
+        <a href="../#live" class="btn btn--ghost btn--lg">Try the live demo</a>
       </div>
     </section>
 
@@ -283,6 +300,7 @@ def page(p):
 {intro_html}
         </div>
       </div>
+      <div class="page-shot">{shot(p['slug'])}</div>
     </section>
 
     <section class="section section--tint" aria-labelledby="list-title">
@@ -315,13 +333,15 @@ def page(p):
     </section>
 
     <section class="cta" id="demo" aria-labelledby="demo-title">
-      <h2 class="cta__title" id="demo-title">See Nsure Telemetry on your own fleet</h2>
-      <p>Call us to book a demo and we'll show you live vehicle tracking, trip replay and alerts in action.</p>
+      <h2 class="cta__title" id="demo-title">See your own vehicles on this map</h2>
+      <p>Call and tell us what you run. We'll show you Nsure Telemetry and set up your vehicles for you.</p>
       <a href="{PHONE_TEL}" class="btn btn--dark btn--lg">Call {PHONE} <span aria-hidden="true">→</span></a>
     </section>
   </main>
 
 {FOOTER}
+
+  <div class="callbar"><a href="{PHONE_TEL}" class="btn btn--brand">Call {PHONE}</a><a href="../#live" class="btn btn--dark">Live demo</a></div>
 
   <script src="../script.js"></script>
 </body>
