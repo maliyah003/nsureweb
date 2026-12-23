@@ -9,6 +9,7 @@ ROOT = sys.argv[1]
 URL = "https://nsure.tech/"
 PHONE_TEL = "tel:+94789916619"
 PHONE = "078 991 6619"
+WHATSAPP = "https://wa.me/94789916619?text=Hi%20Nsure%2C%20I%27d%20like%20a%20demo%20of%20Nsure%20Telemetry."
 
 index = open(os.path.join(ROOT, "index.html")).read()
 
@@ -57,7 +58,7 @@ PAGES = [
             ("Does Nsure GPS tracking work across Sri Lanka?", "Trackers send their position over the mobile network, so they work wherever the vehicle has 2G or 4G coverage. If a tracker briefly loses signal, it keeps its positions and sends them when it reconnects."),
             ("Is Nsure Telemetry available in Sinhala?", "Yes. Each person can choose English or Sinhala, and their menus, reports and alerts follow that choice."),
             ("Which GPS trackers can I use?", "GT06-family trackers, such as the Concox WeTrack Lite, and H02 trackers. If you already have trackers, tell us the model and we will check it for you."),
-            ("How do I start tracking my vehicles?", "Call Nsure on 078 991 6619 to book a demo. We will show you the platform and help you set up trackers for your vehicles."),
+            ("How do I start tracking my vehicles?", "Call or WhatsApp Nsure on 078 991 6619 to book a demo. We will show you the platform and help you set up trackers for your vehicles."),
         ],
     },
     {
@@ -334,14 +335,17 @@ def page(p):
 
     <section class="cta" id="demo" aria-labelledby="demo-title">
       <h2 class="cta__title" id="demo-title">See your own vehicles on this map</h2>
-      <p>Call and tell us what you run. We'll show you Nsure Telemetry and set up your vehicles for you.</p>
-      <a href="{PHONE_TEL}" class="btn btn--dark btn--lg">Call {PHONE} <span aria-hidden="true">→</span></a>
+      <p>Call or message us and tell us what you run. We'll show you Nsure Telemetry and set up your vehicles for you.</p>
+      <div class="cta__actions">
+        <a href="{PHONE_TEL}" class="btn btn--dark btn--lg">Call {PHONE}</a>
+        <a href="{WHATSAPP}" class="btn btn--light btn--lg" target="_blank" rel="noopener">Chat on WhatsApp</a>
+      </div>
     </section>
   </main>
 
 {FOOTER}
 
-  <div class="callbar"><a href="{PHONE_TEL}" class="btn btn--brand">Call {PHONE}</a><a href="../#live" class="btn btn--dark">Live demo</a></div>
+  <div class="callbar"><a href="{PHONE_TEL}" class="btn btn--brand">Call {PHONE}</a><a href="{WHATSAPP}" class="btn btn--wa" target="_blank" rel="noopener">WhatsApp</a></div>
 
   <script src="../script.js"></script>
 </body>
